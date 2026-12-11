@@ -18,11 +18,11 @@ Analysis of Telco customer data in Microsoft Excel to understand why customers l
 
 ## Tools
 
-- Microsoft Excel ([add what you used, e.g. pivot tables, formulas, charts])
+- Microsoft Excel (pivot tables,charts)
 
 ## Approach
 
-1. Cleaned and organised the customer data ([list your steps, e.g. fixed blank values, standardised columns]).
+1. Cleaned and organised the customer data (fixed blank values, standardised columns).
 2. Calculated churn rates across contract type, tenure, internet service, payment method and senior status.
 3. Compared the monthly charges of churned and retained customers.
 4. Built graphs of the patterns and wrote a recommendation for each finding.
@@ -37,14 +37,6 @@ Analysis of Telco customer data in Microsoft Excel to understand why customers l
 | Electronic check users churn at **45.3%**, versus **15-17%** for auto-pay | Offer a monthly bill credit (e.g. $5) to switch to automatic payment |
 | Senior citizens churn at **41.7%**, versus **23.6%** for non-seniors | Create a senior-friendly support tier with dedicated phone support and simpler plans |
 | Churned customers pay **$13.17 more** per month ($74.44 versus $61.27) | Introduce a loyalty rewards programme tied to tenure milestones, so higher-paying customers feel valued |
-
-## Charts
-
-[Add screenshots of your Excel charts here, e.g. `![Churn by contract type](images/churn_by_contract.png)`]
-
-## Repository contents
-
-- `[your Excel file name]`: the cleaned data, calculations and charts
 
 ## Author
 
